@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 400">
+<defs><path id="ring" d="M240 59a141 141 0 1 1-.1 0"/></defs>
+<rect width="480" height="400" fill="#ded5c3"/>
+<g fill="none" stroke="#6f7960" opacity=".42"><rect x="13" y="13" width="454" height="374"/><rect x="18" y="18" width="444" height="364"/><path d="M18 71Q65 68 70 18M410 18Q415 68 462 71M18 329Q65 332 70 382M410 382Q415 332 462 329"/></g>
+<text font-family="Georgia,serif" fill="#515944" font-size="19" letter-spacing="3.2"><textPath xlink:href="#ring" textLength="881" lengthAdjust="spacing">OOVEVA ✳ OOVEVA ✳ OOVEVA ✳ OOVEVA ✳ OOVEVA ✳ </textPath></text>
+<svg xmlns="http://www.w3.org/2000/svg" x="114" y="102" width="252" height="200" viewBox="0 0 260 210" fill="none" stroke="#48513d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Two olive-line coffee cups</title>
+<g transform="rotate(-7 130 110)">
+<path d="M65 98Q124 110 187 96C184 153 166 188 126 190C91 191 70 158 65 98Z" fill="#eee3d1"/>
+<path d="M185 119C228 107 227 157 181 156M186 129C211 122 210 146 183 146"/>
+<path d="M78 143q14 11 27 4t0-14q-7 10 12 17t21-12q-5-10-10 0t14 13q14 1 19-13"/>
+<path d="M72 43C69 94 89 125 132 126C171 127 190 96 192 47Z" fill="#eee3d1"/>
+<ellipse cx="132" cy="46" rx="60" ry="14" fill="#eee3d1"/>
+<path d="M80 50Q128 35 184 50Q135 68 80 50Z" fill="#59614c" stroke="none"/>
+<path d="M72 59C27 41 28 90 77 92M72 69C48 59 47 79 74 82"/>
+<path d="M79 85q10 9 24 6t4-13q-9 7 4 16t26-4q4-11-4-10t5 15q14 8 25-7"/>
+</g></svg>
+
+<text x="240" y="364" text-anchor="middle" fill="#515944" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">THE IN-HOUSE CAFÉ</text></svg>
